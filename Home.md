@@ -1,6 +1,6 @@
 # Welcome to the Crudify Wiki
 
-Welcome to the official wiki for **Crudify**! This wiki is here to help you get the most out of this powerful NestJS library that makes it easy to generate CRUD endpoints for your Mongoose models. Whether you're just starting or need advanced configurations, you've come to the right place.
+Welcome to the official wiki for **Crudify**! This wiki is here to help you get the most out of this powerful NestJS library that makes it easy to generate CRUD endpoints for your Mongoose models. Whether you're just starting or need advanced configurations, you've come to the right place. [npm](https://www.npmjs.com/package/ncrudify)
 
 ## 📚 Documentation
 
