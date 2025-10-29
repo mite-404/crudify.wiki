@@ -7,10 +7,10 @@ Welcome to the official wiki for **Crudify**! This wiki is here to help you get 
 Here, you’ll find everything you need to understand and configure **Crudify** in your NestJS project:
 
 - **[Getting Started](https://github.com/mite-404/crudify/wiki/Get-Started)**: Step-by-step guide to install and use Crudify.
-- **[Advanced Configuration](https://github.com/mite-404/nest-crudify/wiki/ICrudify)**: Learn about customization and extending the generated endpoints.
-- **[Swagger](https://github.com/mite-404/nest-crudify/wiki/Configuring-Swagger)**: Learn how to fully customize Swagger.
-- **[Logger](https://github.com/mite-404/nest-crudify/wiki/Configuring-Logger)**: Learn about the built-in logger.
-- **[Query parser](https://github.com/mite-404/nest-crudify/wiki/Query-Parser-Documentation)**: Full documentation of the query parser.
+- **[Advanced Configuration](https://github.com/mite-404/crudify/wiki/ICrudify)**: Learn about customization and extending the generated endpoints.
+- **[Swagger](https://github.com/mite-404/crudify/wiki/Configuring-Swagger)**: Learn how to fully customize Swagger.
+- **[Logger](https://github.com/mite-404/crudify/wiki/Configuring-Logger)**: Learn about the built-in logger.
+- **[Query parser](https://github.com/mite-404/crudify/wiki/Query-Parser-Documentation)**: Full documentation of the query parser.
 
 ## 🎨 Customization
 
