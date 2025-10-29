@@ -14,7 +14,7 @@ Here, you’ll find everything you need to understand and configure **Crudify** 
 
 ## 🎨 Customization
 
-Need to customize your endpoints? We’ve got you covered. Learn how to tweak the generated CRUD operations for your specific needs with the [Customization guide](https://github.com/mite-404/nest-crudify/wiki/ICrudify).
+Need to customize your endpoints? We’ve got you covered. Learn how to tweak the generated CRUD operations for your specific needs with the [Customization guide](https://github.com/mite-404/crudify/wiki/ICrudify).
 
 ## 🛠️ Configuration and Advanced Topics
 
@@ -26,4 +26,4 @@ We love contributions from the community! Found a bug or have an idea? Open an i
 
 ## 🤔 Got Questions?
 
-If you have any questions or need help, don't hesitate to [open an issue](https://github.com/mite-404/nest-crudify/issues) on GitHub or check the existing issues for answers.
+If you have any questions or need help, don't hesitate to [open an issue](https://github.com/mite-404/crudify/issues) on GitHub or check the existing issues for answers.
