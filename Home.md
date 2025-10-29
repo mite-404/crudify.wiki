@@ -6,15 +6,15 @@ Welcome to the official wiki for **Crudify**! This wiki is here to help you get 
 
 Here, you’ll find everything you need to understand and configure **Crudify** in your NestJS project:
 
-- **[Getting Started](https://github.com/mitinoh/nest-crudify)**: Step-by-step guide to install and use Crudify.
-- **[Advanced Configuration](https://github.com/mitinoh/nest-crudify/wiki/ICrudify)**: Learn about customization and extending the generated endpoints.
-- **[Swagger](https://github.com/mitinoh/nest-crudify/wiki/Configuring-Swagger)**: Learn how to fully customize Swagger.
-- **[Logger](https://github.com/mitinoh/nest-crudify/wiki/Configuring-Logger)**: Learn about the built-in logger.
-- **[Query parser](https://github.com/mitinoh/nest-crudify/wiki/Query-Parser-Documentation)**: Full documentation of the query parser.
+- **[Getting Started](https://github.com/mite-404/crudify/wiki/Get-Started)**: Step-by-step guide to install and use Crudify.
+- **[Advanced Configuration](https://github.com/mite-404/nest-crudify/wiki/ICrudify)**: Learn about customization and extending the generated endpoints.
+- **[Swagger](https://github.com/mite-404/nest-crudify/wiki/Configuring-Swagger)**: Learn how to fully customize Swagger.
+- **[Logger](https://github.com/mite-404/nest-crudify/wiki/Configuring-Logger)**: Learn about the built-in logger.
+- **[Query parser](https://github.com/mite-404/nest-crudify/wiki/Query-Parser-Documentation)**: Full documentation of the query parser.
 
 ## 🎨 Customization
 
-Need to customize your endpoints? We’ve got you covered. Learn how to tweak the generated CRUD operations for your specific needs with the [Customization guide](https://github.com/mitinoh/nest-crudify/wiki/ICrudify).
+Need to customize your endpoints? We’ve got you covered. Learn how to tweak the generated CRUD operations for your specific needs with the [Customization guide](https://github.com/mite-404/nest-crudify/wiki/ICrudify).
 
 ## 🛠️ Configuration and Advanced Topics
 
@@ -26,4 +26,4 @@ We love contributions from the community! Found a bug or have an idea? Open an i
 
 ## 🤔 Got Questions?
 
-If you have any questions or need help, don't hesitate to [open an issue](https://github.com/mitinoh/nest-crudify/issues) on GitHub or check the existing issues for answers.
+If you have any questions or need help, don't hesitate to [open an issue](https://github.com/mite-404/nest-crudify/issues) on GitHub or check the existing issues for answers.
