@@ -11,6 +11,7 @@ Here, you’ll find everything you need to understand and configure **Crudify** 
 - **[Swagger](https://github.com/mite-404/crudify/wiki/Configuring-Swagger)**: Learn how to fully customize Swagger.
 - **[Logger](https://github.com/mite-404/crudify/wiki/Configuring-Logger)**: Learn about the built-in logger.
 - **[Query parser](https://github.com/mite-404/crudify/wiki/Query-Parser-Documentation)**: Full documentation of the query parser.
+- **[Configuration service](https://github.com/mite-404/crudify/wiki/Configuration-service)**: Full documentation of configService.
 
 ## 🎨 Customization
 
